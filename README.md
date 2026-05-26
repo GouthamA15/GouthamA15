@@ -1,32 +1,37 @@
 # 💫 About Me:
-🔭 I’m currently working on<br><br>
-* Full Stack Web Development projects<br>
-* College Management System (KUCET CMS)<br>
-* Building backend + AI integration skills<br>
-* DSA and LeetCode practice using Java<br><br>
-👯 I’m looking to collaborate on<br><br>
-* MERN Stack projects<br>
-* AI-powered web apps<br>
-* Open source frontend/backend projects<br><br>
-🤝 I’m looking for help with<br><br>
-* System design and scalable backend architecture<br>
-* AI agents, RAG, and GenAI integrations<br>
-* Internship opportunities<br><br>
-🌱 I’m currently learning<br><br>
-* JavaScript, Node.js, Express.js<br>
-* Java and DSA<br>
-* Backend development concepts<br>
-* Generative & Agentic AI<br>
-* English communication skills<br><br>
-💬 Ask me about<br><br>
-* MERN stack basics<br>
-* Web development<br>
-* College project architecture<br>
-* DSA learning journey<br>
-* AI tools for development<br><br>
-⚡ Fun fact<br><br>
-I enjoy mixing AI to
-ols with coding to build faster and smarter projects.
+
+🔭 I’m currently working on  
+- Full Stack Web Development projects  
+- College Management System (KUCET CMS)  
+- Building backend + AI integration skills  
+- DSA and LeetCode practice using Java  
+
+👯 I’m looking to collaborate on  
+- MERN Stack projects  
+- AI-powered web applications  
+- Open-source frontend/backend projects  
+
+🤝 I’m looking for help with  
+- System design and scalable backend architecture  
+- AI agents, RAG, and GenAI integrations  
+- Internship opportunities  
+
+🌱 I’m currently learning  
+- JavaScript, Node.js, and Express.js  
+- Java and DSA  
+- Backend development concepts  
+- Generative & Agentic AI  
+- English communication skills  
+
+💬 Ask me about  
+- MERN Stack basics  
+- Web development  
+- College project architecture  
+- My DSA learning journey  
+- AI tools for development  
+
+⚡ Fun fact  
+I enjoy combining AI tools with coding to build faster and smarter projects.
 
 
 ## 🌐 Socials:
