@@ -1,41 +1,32 @@
 # 💫 About Me:
 🔭 I’m currently working on<br><br>
-
 * Full Stack Web Development projects<br>
 * College Management System (KUCET CMS)<br>
 * Building backend + AI integration skills<br>
 * DSA and LeetCode practice using Java<br><br>
-
 👯 I’m looking to collaborate on<br><br>
-
 * MERN Stack projects<br>
 * AI-powered web apps<br>
 * Open source frontend/backend projects<br><br>
-
 🤝 I’m looking for help with<br><br>
-
 * System design and scalable backend architecture<br>
 * AI agents, RAG, and GenAI integrations<br>
 * Internship opportunities<br><br>
-
 🌱 I’m currently learning<br><br>
-
 * JavaScript, Node.js, Express.js<br>
 * Java and DSA<br>
 * Backend development concepts<br>
 * Generative & Agentic AI<br>
 * English communication skills<br><br>
-
 💬 Ask me about<br><br>
-
-* MERN stack basics<br>* Web development<br>
+* MERN stack basics<br>
+* Web development<br>
 * College project architecture<br>
 * DSA learning journey<br>
 * AI tools for development<br><br>
-
 ⚡ Fun fact<br><br>
-
-I enjoy mixing AI tools with coding to build faster and smarter projects.
+I enjoy mixing AI to
+ols with coding to build faster and smarter projects.
 
 
 ## 🌐 Socials:
